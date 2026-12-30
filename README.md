@@ -6,7 +6,7 @@ I build full-stack web apps, lightweight desktop tools, and 2D and 3D games.
 
 <br />
 
-![Stack](https://skillicons.dev/icons?i=react,nextjs,vue,ts,tailwind,express,postgres,rust,cs,unity,py,cpp)
+![Stack](https://skillicons.dev/icons?i=react,nextjs,vue,ts,tailwind,express,postgres,cs,unity,py)
 
 <br />
 
